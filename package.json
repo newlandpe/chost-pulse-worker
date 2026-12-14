@@ -14,7 +14,7 @@
     "badge-maker": "^6.0.0",
     "esbuild": "^0.28.2",
     "hono": "^4.13.23",
-    "ioredis": "^6.0.0",
+    "ioredis": "^6.1.1",
     "simple-icons": "^16.40.0"
   },
   "devDependencies": {
